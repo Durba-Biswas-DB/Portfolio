@@ -2,7 +2,7 @@
 
 A personal portfolio site for Durba Biswas, Full-Stack Developer (Bangalore, India).
 
-🌐 **Live:** _to be added after deploy_
+🌐 **Live:** https://portfolio-tan-xi-26.vercel.app/
 
 ## Tech
 
