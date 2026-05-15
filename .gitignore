@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+*.swp
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Exploration files (not part of the live site)
+portfolio.html
+theme-samples.html
+theme-samples-v2.html
+
+# Environment
+.env
+.env.local

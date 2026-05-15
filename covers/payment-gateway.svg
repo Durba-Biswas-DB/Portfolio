@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4842f"/>
+      <stop offset="50%" stop-color="#c2562a"/>
+      <stop offset="100%" stop-color="#5c2410"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="50%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#fff7ea" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#fff7ea" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grain3" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.6" fill="#fff7ea" opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="600" fill="url(#bg3)"/>
+  <rect width="1200" height="600" fill="url(#glow3)"/>
+  <rect width="1200" height="600" fill="url(#grain3)"/>
+
+  <!-- Soft diagonal lines suggesting motion -->
+  <g stroke="#fff7ea" stroke-width="1" opacity="0.12">
+    <line x1="-100" y1="80" x2="400" y2="-100"/>
+    <line x1="-100" y1="160" x2="400" y2="-20"/>
+    <line x1="-100" y1="240" x2="400" y2="60"/>
+    <line x1="800" y1="560" x2="1300" y2="380"/>
+    <line x1="800" y1="640" x2="1300" y2="460"/>
+  </g>
+
+  <!-- Emoji -->
+  <text x="600" y="270" text-anchor="middle"
+        font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif"
+        font-size="140">💳</text>
+
+  <!-- Title -->
+  <text x="600" y="400" text-anchor="middle"
+        font-family="Playfair Display, Georgia, serif"
+        font-style="italic" font-weight="700"
+        font-size="80" fill="#fff7ea"
+        letter-spacing="-0.5">Ready to pay?</text>
+
+  <!-- Subline -->
+  <text x="600" y="455" text-anchor="middle"
+        font-family="Inter, Helvetica, sans-serif"
+        font-size="22" font-weight="500"
+        fill="#fff7ea" opacity="0.78"
+        letter-spacing="3">SPRING BOOT · STRIPE · WEBHOOKS</text>
+
+  <!-- Hairline -->
+  <line x1="500" y1="490" x2="700" y2="490" stroke="#fff7ea" stroke-width="1.2" opacity="0.4"/>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c2562a"/>
+      <stop offset="55%" stop-color="#a04420"/>
+      <stop offset="100%" stop-color="#3a2418"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx="70%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#f4a574" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#f4a574" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grain4" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.6" fill="#fff7ea" opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="600" fill="url(#bg4)"/>
+  <rect width="1200" height="600" fill="url(#glow4)"/>
+  <rect width="1200" height="600" fill="url(#grain4)"/>
+
+  <!-- Subtle radiating arcs evoking "scanning" -->
+  <g stroke="#fff7ea" fill="none" opacity="0.18">
+    <circle cx="600" cy="270" r="150" stroke-width="1"/>
+    <circle cx="600" cy="270" r="220" stroke-width="1" opacity="0.6"/>
+    <circle cx="600" cy="270" r="300" stroke-width="1" opacity="0.35"/>
+  </g>
+
+  <!-- Emoji -->
+  <text x="600" y="265" text-anchor="middle"
+        font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif"
+        font-size="140">🔍</text>
+
+  <!-- Title -->
+  <text x="600" y="400" text-anchor="middle"
+        font-family="Playfair Display, Georgia, serif"
+        font-style="italic" font-weight="700"
+        font-size="72" fill="#fff7ea"
+        letter-spacing="-0.5">Analyse your ATS Score</text>
+
+  <!-- Subline -->
+  <text x="600" y="455" text-anchor="middle"
+        font-family="Inter, Helvetica, sans-serif"
+        font-size="22" font-weight="500"
+        fill="#fff7ea" opacity="0.78"
+        letter-spacing="3">REACT · NODE · MONGO · AI</text>
+
+  <!-- Hairline -->
+  <line x1="500" y1="490" x2="700" y2="490" stroke="#fff7ea" stroke-width="1.2" opacity="0.4"/>
+</svg>

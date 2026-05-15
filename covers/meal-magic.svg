@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e9a675"/>
+      <stop offset="55%" stop-color="#d4842f"/>
+      <stop offset="100%" stop-color="#8b3a1f"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="80%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#fff7ea" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#fff7ea" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grain2" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.6" fill="#fff7ea" opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="600" fill="url(#bg2)"/>
+  <rect width="1200" height="600" fill="url(#glow2)"/>
+  <rect width="1200" height="600" fill="url(#grain2)"/>
+
+  <!-- Soft circular plate motif -->
+  <circle cx="170" cy="120" r="200" fill="none" stroke="#fff7ea" stroke-width="1.5" opacity="0.16"/>
+  <circle cx="170" cy="120" r="280" fill="none" stroke="#fff7ea" stroke-width="1" opacity="0.10"/>
+  <circle cx="1060" cy="510" r="150" fill="none" stroke="#fff7ea" stroke-width="1.5" opacity="0.16"/>
+  <circle cx="1060" cy="510" r="220" fill="none" stroke="#fff7ea" stroke-width="1" opacity="0.10"/>
+
+  <!-- Emoji -->
+  <text x="600" y="265" text-anchor="middle"
+        font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif"
+        font-size="150">🍲</text>
+
+  <!-- Title -->
+  <text x="600" y="400" text-anchor="middle"
+        font-family="Playfair Display, Georgia, serif"
+        font-style="italic" font-weight="700"
+        font-size="78" fill="#fff7ea"
+        letter-spacing="-0.5">Let's cook together</text>
+
+  <!-- Subline -->
+  <text x="600" y="455" text-anchor="middle"
+        font-family="Inter, Helvetica, sans-serif"
+        font-size="22" font-weight="500"
+        fill="#fff7ea" opacity="0.78"
+        letter-spacing="3">AI · MEAL PLANNING · NEXT.JS</text>
+
+  <!-- Hairline -->
+  <line x1="500" y1="490" x2="700" y2="490" stroke="#fff7ea" stroke-width="1.2" opacity="0.4"/>
+</svg>
